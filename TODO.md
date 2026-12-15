@@ -41,7 +41,7 @@
 - [ ] Later: a "Writing" section with one technical post (for example, building the LiveKit agent server)
 
 ## Done
-- **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV).
+- **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV) (`478922b`). Public PDF on the site and the `make send` copy with phone both checked at one page; CV stays at 3.
 - **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
 - **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).
 - **LinkedIn (December 2026):**
