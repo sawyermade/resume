@@ -48,7 +48,7 @@
 - **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV) (`478922b`). Public PDF on the site and the `make send` copy with phone both checked at one page; CV stays at 3.
 - **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
 - **Resume and CV:** all TODO markers cleared; added about 8,000 inspections a month and AWS EC2 NVIDIA GPU instances (also on the site and write-ups); CV Ph.D. entry now matches the resume.
-- **GitHub:** pinned resume, detectron2_pkgs, mvp_grasp, py-super-sample, mean_shift_cpu_cuda, macos_win10_usb; profile README published at github.com/sawyermade/sawyermade.
+- **GitHub:** pinned 6 repos, in this order: resume (first), macos_win10_usb, detectron2_pkgs, mvp_grasp, mean_shift_cpu_cuda, py-super-sample; profile README published at github.com/sawyermade/sawyermade.
 - **Deploy:** GitHub Actions bumped to Node 24 versions (checkout v7, setup-tectonic v4, cache v6, setup-node v7, upload-pages-artifact v5, deploy-pages v5); deploy runs with no deprecation warnings (`40b34c4`).
 - **Site:** favicon replaced with a terminal-style green-on-dark "DS" icon: `favicon.ico`, 32 px PNG, SVG, and Apple touch icon; checked in Safari (`f5e9513`). The Solaire avatar stays as the link-preview image.
 - **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).
