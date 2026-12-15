@@ -36,13 +36,14 @@
 - [x] Update LinkedIn to match the resume (see Done)
 - [ ] Clean up GitHub: delete the public Microsoft-Activation-Scripts fork, rename or make private `Ass4`–`Ass8` and `hoa_shit`, pin 4–6 best repos, add a profile README
 - [ ] Decide on `tensorrt-frame-server-od`: make it public and add it to the site, or leave it off
-- [ ] Bump the GitHub Actions in `.github/workflows/deploy.yml` off Node 20 (GitHub deprecation warning)
+- [x] Bump the GitHub Actions in `.github/workflows/deploy.yml` off Node 20 (see Done)
 - [ ] Add a link-preview image (Open Graph) for LinkedIn and Slack
 - [ ] Later: a "Writing" section with one technical post (for example, building the LiveKit agent server)
 
 ## Done
 - **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV) (`478922b`). Public PDF on the site and the `make send` copy with phone both checked at one page; CV stays at 3.
 - **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
+- **Deploy:** GitHub Actions bumped to Node 24 versions (checkout v7, setup-tectonic v4, cache v6, setup-node v7, upload-pages-artifact v5, deploy-pages v5); deploy runs with no deprecation warnings (`40b34c4`).
 - **Site:** favicon replaced with a terminal-style green-on-dark "DS" icon: `favicon.ico`, 32 px PNG, SVG, and Apple touch icon; checked in Safari (`f5e9513`). The Solaire avatar stays as the link-preview image.
 - **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).
 - **LinkedIn (December 2026):**
