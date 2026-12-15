@@ -7,7 +7,7 @@
   - [ ] Year (says 2026)
   - [ ] Does the agent join every call?
   - [ ] Do results come back into the call, and how are they shown?
-  - [ ] Which speech, translation, and detection models? What hardware does it run on?
+  - [ ] Which speech and translation models? What hardware does it run on? (Detection is now described as DeepStream and TensorRT, kept general on purpose.)
   - [ ] Are the apps on LiveKit in production now?
 - [ ] **LLM and RAG platform** (`llm-rag-platform.md`): years (says 2025–2026); is SjurGPT the front end for the RAG service?
 - [ ] **On-device ML** (`on-device-ml.md`): captions are described as coming from the ACS transcript. Did that change with LiveKit? Add on-device detection if it exists (model, framework).
@@ -17,7 +17,8 @@
 
 ### Resume, CV, and profile
 - [ ] Exact title at Sjur Solutions, and start date (says Feb 2023)
-- [ ] Ph.D. status (says "coursework, 2018–2022")
+- [x] Ph.D. status: coursework, stopped May 2022, not completed
+- [ ] Ph.D. start date: LinkedIn says Jan 2021, `profile.yaml` says Aug 2018
 - [ ] Venue for "An Examination of Proposal-based Approaches…" (2018), and whether the Scholar list is complete
 - [ ] iOS stack details: SwiftUI or UIKit
 - [ ] Resume runs slightly onto page 2; trim to one page or fill out two
@@ -32,9 +33,25 @@
 ## To finish
 - [ ] Pick a look (Terminal or Clean) and delete the other, or keep the switcher
 - [ ] Remove "Open to ML engineering roles" from the hero and Contact once hired
-- [ ] Update LinkedIn to match the resume
+- [x] Update LinkedIn to match the resume (see Done)
 - [ ] Clean up GitHub: delete the public Microsoft-Activation-Scripts fork, rename or make private `Ass4`–`Ass8` and `hoa_shit`, pin 4–6 best repos, add a profile README
 - [ ] Decide on `tensorrt-frame-server-od`: make it public and add it to the site, or leave it off
 - [ ] Bump the GitHub Actions in `.github/workflows/deploy.yml` off Node 20 (GitHub deprecation warning)
 - [ ] Add a link-preview image (Open Graph) for LinkedIn and Slack
 - [ ] Later: a "Writing" section with one technical post (for example, building the LiveKit agent server)
+
+## Done
+- **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
+- **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).
+- **LinkedIn (December 2026):**
+  - Headline: Machine Learning Engineer, open to remote or Tampa.
+  - About rewritten.
+  - New role: Software Engineer at Sjur Solutions, Feb 2023 to present, with full description (includes DeepStream and TensorRT).
+  - USF roles: Graduate Research Assistant and Graduate Teaching Assistant, ending May 2022.
+  - Education: Ph.D. changed to "Ph.D. coursework (not completed)", ending May 2022.
+  - Contact info: GitHub added.
+  - Featured: danielsawyer.com, then the RAG and LiveKit write-ups; old resume and CV PDFs removed.
+  - Open to Work: ML Engineer, Computer Vision Engineer, AI Engineer, Software Engineer (ML); Tampa on-site, hybrid, or remote; recruiters only.
+  - Publications: the 3 papers.
+  - Skills: 17 added and linked to Sjur (LLM, RAG, LiveKit, WebRTC, Kotlin, Swift, Android, iOS, FastAPI, Docker, AWS, Azure, LangChain, DeepStream, NVIDIA TensorRT, Jetpack Compose, GraphQL). Machine Learning, Computer Vision, PyTorch, and Python also linked to Sjur.
+  - Top 5 skills: Machine Learning, Computer Vision, LLM, PyTorch, RAG.
