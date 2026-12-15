@@ -18,7 +18,7 @@
 ### Resume, CV, and profile
 - [ ] Exact title at Sjur Solutions, and start date (says Feb 2023)
 - [x] Ph.D. status: coursework, stopped May 2022, not completed
-- [ ] Ph.D. start date: LinkedIn says Jan 2021, `profile.yaml` says Aug 2018
+- [x] Ph.D. dates: Aug 2018 to May 2022 everywhere
 - [ ] Venue for "An Examination of Proposal-based Approaches…" (2018), and whether the Scholar list is complete
 - [ ] iOS stack details: SwiftUI or UIKit
 - [ ] Resume runs slightly onto page 2; trim to one page or fill out two
@@ -48,7 +48,7 @@
   - About rewritten.
   - New role: Software Engineer at Sjur Solutions, Feb 2023 to present, with full description (includes DeepStream and TensorRT).
   - USF roles: Graduate Research Assistant and Graduate Teaching Assistant, ending May 2022.
-  - Education: Ph.D. changed to "Ph.D. coursework (not completed)", ending May 2022.
+  - Education: Ph.D. changed to "Ph.D. coursework (not completed)", Aug 2018 to May 2022.
   - Contact info: GitHub added.
   - Featured: danielsawyer.com, then the RAG and LiveKit write-ups; old resume and CV PDFs removed.
   - Open to Work: ML Engineer, Computer Vision Engineer, AI Engineer, Software Engineer (ML); Tampa on-site, hybrid, or remote; recruiters only.
