@@ -1,0 +1,48 @@
+<!DOCTYPE html>
+<!--
+  LinkedIn cover photo (background image), in the site's terminal colors.
+  LinkedIn size is 1584x396; upload linkedin-banner@2x.png. Your profile photo covers
+  the bottom-left corner and phones crop the sides, so keep text in the center-right.
+  Re-render from the repo root:
+    C="/Applications/Google Chrome.app/Contents/MacOS/Google Chrome"
+    for s in 1 2; do n=linkedin-banner; [ $s = 2 ] && n=linkedin-banner@2x
+      "$C" --headless=new --hide-scrollbars --virtual-time-budget=4000 --force-device-scale-factor=$s \
+        --window-size=1584,396 --screenshot="$PWD/assets/linkedin-banner/$n.png" "file://$PWD/assets/linkedin-banner/index.html"; done
+-->
+<html><head><meta charset="utf-8">
+<link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;600;700&family=JetBrains+Mono:wght@400;500;600&display=block" rel="stylesheet">
+<style>
+  html,body{margin:0;background:#222}
+  #b{position:relative;width:1584px;height:396px;overflow:hidden;background:#0a0e13;font-family:Inter,sans-serif;color:#d5dde7}
+  /* dot grid */
+  #b::before{content:"";position:absolute;inset:0;background-image:radial-gradient(#1e2935 1.2px,transparent 1.3px);background-size:24px 24px;opacity:.9}
+  /* soft glow behind text */
+  #glow{position:absolute;right:-120px;top:-160px;width:900px;height:700px;background:radial-gradient(closest-side,rgba(61,220,132,.10),transparent 70%)}
+  .box{position:absolute;border:2px solid #3ddc84;border-radius:3px;background:linear-gradient(135deg,rgba(61,220,132,.10),rgba(61,220,132,.02));box-shadow:0 0 24px rgba(61,220,132,.08)}
+  .box.y{border-color:#f2c14e;background:linear-gradient(135deg,rgba(242,193,78,.12),rgba(242,193,78,.02));box-shadow:0 0 24px rgba(242,193,78,.08)}
+  .box span{position:absolute;top:-22px;left:-2px;font:500 13px "JetBrains Mono",monospace;padding:2px 6px;background:#3ddc84;color:#06140c;white-space:nowrap;border-radius:2px 2px 0 0}
+  .box.y span{background:#f2c14e;color:#1a1405}
+  .box.dim{opacity:.55}
+  #txt{position:absolute;left:580px;top:58px;width:800px}
+  .k{font:500 20px "JetBrains Mono",monospace;color:#3ddc84;letter-spacing:.02em}
+  h1{margin:14px 0 0;font:700 46px/1.12 Inter,sans-serif;letter-spacing:-.02em;color:#eef3f8}
+  h1 em{font-style:normal;color:#3ddc84}
+  .tags{margin-top:26px;font:400 17px "JetBrains Mono",monospace;color:#8494a7}
+  .tags b{color:#2b3846;font-weight:400;margin:0 10px}
+  .url{margin-top:30px;font:500 19px "JetBrains Mono",monospace;color:#d5dde7}
+  .url::before{content:"> ";color:#3ddc84}
+  .cur{display:inline-block;width:10px;height:20px;background:#3ddc84;vertical-align:-3px;margin-left:4px}
+</style></head><body>
+<div id="b">
+  <div id="glow"></div>
+  <div class="box" style="left:70px;top:58px;width:170px;height:120px"><span>person 0.97</span></div>
+  <div class="box y" style="left:270px;top:96px;width:120px;height:86px"><span>crack 0.91</span></div>
+  <div class="box dim" style="left:405px;top:40px;width:110px;height:150px"><span>door 0.88</span></div>
+  <div id="txt">
+    <div class="k">// machine learning engineer</div>
+    <h1>Computer vision, <em>real-time video AI</em>,<br>and self-hosted LLM systems.</h1>
+    <div class="tags">PyTorch<b>/</b>TensorRT<b>/</b>DeepStream<b>/</b>LiveKit<b>/</b>vLLM<b>/</b>RAG</div>
+    <div class="url">danielsawyer.com<span class="cur"></span></div>
+  </div>
+</div>
+</body></html>
