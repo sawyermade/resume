@@ -36,9 +36,9 @@
 - [ ] Pick a look (Terminal or Clean) and delete the other, or keep the switcher
 - [ ] Remove "Open to ML engineering roles" from the hero and Contact once hired
 - [x] Update LinkedIn to match the resume (see Done)
-- [x] GitHub: pinned 6 repos and published a profile README (see Done)
+- [x] GitHub: pinned 6 repos, published a profile README, changed name and bio (see Done)
 - [ ] GitHub: profile README repo exists but isn't showing on the profile page yet; check it
-- [ ] GitHub (optional): make private `win10_repack`, `autodesk-blocker`, `hoa_shit`, `Ass4`–`Ass8`, `BestWorkerScoringFunc`, `inspection-type-helper-bot`; delete forks `Microsoft-Activation-Scripts`, `autodesk-complete-uninstaller`, `fusee-launcher`; change GitHub name and bio
+- [ ] GitHub (optional): make private `win10_repack`, `autodesk-blocker`, `hoa_shit`, `Ass4`–`Ass8`, `BestWorkerScoringFunc`, `inspection-type-helper-bot`; delete forks `Microsoft-Activation-Scripts`, `autodesk-complete-uninstaller`, `fusee-launcher`
 - [ ] Decide on `tensorrt-frame-server-od`: make it public and add it to the site, or leave it off
 - [x] Bump the GitHub Actions in `.github/workflows/deploy.yml` off Node 20 (see Done)
 - [ ] Add a link-preview image (Open Graph) for LinkedIn and Slack
@@ -48,7 +48,7 @@
 - **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV) (`478922b`). Public PDF on the site and the `make send` copy with phone both checked at one page; CV stays at 3.
 - **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
 - **Resume and CV:** all TODO markers cleared; added about 8,000 inspections a month and AWS EC2 NVIDIA GPU instances (also on the site and write-ups); CV Ph.D. entry now matches the resume.
-- **GitHub:** pinned 6 repos, in this order: resume (first), macos_win10_usb, detectron2_pkgs, mvp_grasp, mean_shift_cpu_cuda, py-super-sample; profile README published at github.com/sawyermade/sawyermade.
+- **GitHub:** pinned 6 repos, in this order: resume (first), macos_win10_usb, detectron2_pkgs, mvp_grasp, mean_shift_cpu_cuda, py-super-sample; profile README published at github.com/sawyermade/sawyermade; name changed to "Daniel Sawyer" and bio to "Machine Learning Engineer. Computer vision, real-time video AI, and LLM systems."
 - **Deploy:** GitHub Actions bumped to Node 24 versions (checkout v7, setup-tectonic v4, cache v6, setup-node v7, upload-pages-artifact v5, deploy-pages v5); deploy runs with no deprecation warnings (`40b34c4`).
 - **Site:** favicon replaced with a terminal-style green-on-dark "DS" icon: `favicon.ico`, 32 px PNG, SVG, and Apple touch icon; checked in Safari (`f5e9513`). The Solaire avatar stays as the link-preview image.
 - **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).
