@@ -37,7 +37,7 @@
 - [ ] Remove "Open to ML engineering roles" from the hero and Contact once hired
 - [x] Update LinkedIn to match the resume (see Done)
 - [x] GitHub: pinned 6 repos, published a profile README, changed name and bio (see Done)
-- [ ] GitHub: profile README repo exists but isn't showing on the profile page yet; check it
+- [ ] GitHub: profile README still not showing on the profile page. Checked: repo name matches login, public, README.md in root with content, no Share-to-profile button, no profile setting hides it. Tried an empty commit and flipping the repo private and back to public; neither helped. Next: wait a day, else ask GitHub Support
 - [ ] GitHub (optional): make private `win10_repack`, `autodesk-blocker`, `hoa_shit`, `Ass4`–`Ass8`, `BestWorkerScoringFunc`, `inspection-type-helper-bot`; delete forks `Microsoft-Activation-Scripts`, `autodesk-complete-uninstaller`, `fusee-launcher`
 - [ ] Decide on `tensorrt-frame-server-od`: make it public and add it to the site, or leave it off
 - [x] Bump the GitHub Actions in `.github/workflows/deploy.yml` off Node 20 (see Done)
