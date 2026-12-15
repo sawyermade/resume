@@ -74,7 +74,7 @@ experience:
     start: 2023-02
     end: present
     highlights:
-      - Built the LiveKit agent server that triggers and orchestrates all real-time AI on live inspections, running live speech translation and detection on inspection video. Moved live video from Azure Communication Services to self-hosted LiveKit (WebRTC) to support it.
+      - Built the LiveKit agent server that triggers and orchestrates all real-time AI on live inspections, running live speech translation and detection on inspection video, with vision models on NVIDIA DeepStream and TensorRT. Moved live video from Azure Communication Services to self-hosted LiveKit (WebRTC) to support it.
       - Built a self-hosted LLM and RAG platform. Qwen2.5-7B served through vLLM (OpenAI-compatible API) behind a FastAPI proxy in Docker on AWS, with a RAG service over the 8-volume 2023 Florida Building Code (pdfplumber parsing, LangChain chunking, sentence-transformer embeddings, FAISS retrieval, streaming answers with history-aware follow-up questions). It backs the internal SjurGPT assistant.
       - Lead developer of the live-video inspection apps. Built Android v2 from scratch in Kotlin and Jetpack Compose, am rebuilding v3 on a new GraphQL backend, and am the main developer of the Swift iOS v3 app; added drone support.
       - Shipped on-device ML and video processing in the apps. Live caption translation runs on the phone (Google ML Kit translation models downloaded on demand, Apple Translation on iOS), and a CameraX and libyuv pipeline feeds raw frames into calls with automatic low-light detection and contrast-limited histogram equalization.
@@ -135,7 +135,7 @@ publications:
 
 skills:
   - group: ML & Vision
-    items: [PyTorch, TensorRT, Detectron2, YOLO, SlowFast, OpenCV, CUDA, TensorFlow, ML Kit]
+    items: [PyTorch, TensorRT, DeepStream, Detectron2, YOLO, SlowFast, OpenCV, CUDA, TensorFlow, ML Kit]
   - group: LLMs & RAG
     items: [vLLM, Qwen2.5, LangChain, FAISS, sentence-transformers, FastAPI]
   - group: Real-time video

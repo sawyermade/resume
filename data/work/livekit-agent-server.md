@@ -3,7 +3,7 @@ title: LiveKit agent server for live inspections
 summary: The server that triggers and orchestrates all real-time AI on Video Inspection Pro's live video inspections, built on a self-hosted LiveKit stack I moved the platform onto.
 period: 2026
 role: Designed and built the agent server; led the move from Azure Communication Services to self-hosted LiveKit
-stack: [LiveKit, LiveKit Agents, WebRTC, Real-time speech translation, Video detection, Android, iOS]
+stack: [LiveKit, LiveKit Agents, WebRTC, Real-time speech translation, Video detection, DeepStream, TensorRT, Android, iOS]
 flowTitle: How a live inspection flows through the agent server
 flow:
   - label: Inspector & contractor apps
@@ -42,7 +42,7 @@ inspection starts, it joins the LiveKit room as a participant, subscribes to the
 and starts the real-time tasks:
 
 - **Live speech translation**, so the inspector and the person on site can each follow the other in their own language.
-- **Detection on the inspection video**, running on the live frames from the phone's camera.
+- **Detection on the inspection video**, running on the live frames from the phone's camera, with vision models on NVIDIA DeepStream and TensorRT.
 
 Results go back into the call while it's still happening.
 

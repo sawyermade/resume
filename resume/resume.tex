@@ -25,7 +25,7 @@ all real-time AI on live video calls, and ships on-device models in the Video In
 whole path from training a model to serving it to building the app that uses it.
 
 \section{Skills}
-\skillrow{ML \& Vision}{PyTorch, TensorRT, Detectron2 (Mask R-CNN), YOLO, SlowFast, ML Kit (on-device), OpenCV, CUDA/Numba, TensorFlow, Real-ESRGAN}
+\skillrow{ML \& Vision}{PyTorch, TensorRT, DeepStream, Detectron2 (Mask R-CNN), YOLO, SlowFast, ML Kit (on-device), OpenCV, CUDA/Numba, TensorFlow, Real-ESRGAN}
 \skillrow{LLMs \& RAG}{vLLM, Qwen2.5, LangChain, FAISS, sentence-transformers, FastAPI, OpenAI-compatible APIs}
 \skillrow{Languages}{Python, C++, Kotlin, Swift, C\#, TypeScript, SQL, Bash}
 \skillrow{Infrastructure}{LiveKit, WebRTC, AWS, Azure (Functions, Communication Services, DevOps), Docker, Linux, PostgreSQL, ROS, Git}
@@ -37,7 +37,7 @@ whole path from training a model to serving it to building the app that uses it.
       {Sjur Solutions \,/\, Video Inspection Pro (remote construction inspections)}{Tampa, FL}
 \begin{itemize}
   \item Built the \textbf{LiveKit agent server} that triggers and orchestrates all real-time AI on live inspections. It joins each call
-        and runs live speech translation and detection on the inspection video. Also moved live video from Azure
+        and runs live speech translation and detection on the inspection video, with vision models on \textbf{NVIDIA DeepStream} and \textbf{TensorRT}. Also moved live video from Azure
         Communication Services to \textbf{self-hosted LiveKit} (WebRTC) to support it.
   \item Built a self-hosted \textbf{LLM and RAG platform}: Qwen2.5-7B on \textbf{vLLM} (OpenAI-compatible API) in
         \textbf{Docker on AWS}, plus a \textbf{RAG} service over the 8-volume 2023 Florida Building Code (PDF-to-Markdown
