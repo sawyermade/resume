@@ -43,6 +43,7 @@
 ## Done
 - **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV) (`478922b`). Public PDF on the site and the `make send` copy with phone both checked at one page; CV stays at 3.
 - **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
+- **Site:** favicon replaced with a terminal-style green-on-dark "DS" icon: `favicon.ico`, 32 px PNG, SVG, and Apple touch icon; checked in Safari (`f5e9513`). The Solaire avatar stays as the link-preview image.
 - **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).
 - **LinkedIn (December 2026):**
   - Headline: Machine Learning Engineer, open to remote or Tampa.
