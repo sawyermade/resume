@@ -21,14 +21,14 @@
 - [x] Ph.D. dates: Aug 2018 to May 2022 everywhere
 - [ ] Venue for "An Examination of Proposal-based Approaches…" (2018), and whether the Scholar list is complete
 - [ ] iOS stack details: SwiftUI or UIKit
-- [ ] Resume runs slightly onto page 2; trim to one page or fill out two
+- [x] Resume trimmed to one page (the CV keeps the full detail)
 
 ## Numbers to add (these make every bullet stronger)
 - [ ] Users, inspections, or calls per month on Video Inspection Pro
 - [ ] Agent server: calls handled, latency
 - [ ] LLM/RAG: users, query volume, latency, GPU
 - [ ] Bots: hours or records saved per week
-- [ ] Frame server: TensorRT or not, frames per second
+- [ ] Frame server: TensorRT or not, frames per second (dropped from the resume for now)
 
 ## To finish
 - [ ] Pick a look (Terminal or Clean) and delete the other, or keep the switcher
@@ -41,6 +41,7 @@
 - [ ] Later: a "Writing" section with one technical post (for example, building the LiveKit agent server)
 
 ## Done
+- **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV).
 - **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
 - **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).
 - **LinkedIn (December 2026):**

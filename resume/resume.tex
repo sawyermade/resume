@@ -1,8 +1,10 @@
-% Industry resume aimed at AI/ML and computer vision roles, 1-2 pages.
+% Industry resume aimed at AI/ML and computer vision roles. Keep it to one page; the CV has the full detail.
 % Content comes from data/profile.yaml.
 % Build with: make resume   (output: build/resume.pdf)
 \documentclass[10pt]{article}
 \usepackage{resumestyle}
+% Let a section start low on the page so the resume stays on one page.
+\renewcommand{\bottomtitlespace}{.05\textheight}
 
 % Uncomment to hide the red [TODO] markers:
 % \finaltrue
@@ -18,89 +20,56 @@
    \href{https://scholar.google.com/citations?user=4F2r-oYAAAAJ}{Google Scholar}}
 
 \section{Summary}
-Machine learning engineer with graduate research in video action detection and vision for robotic
-grasping (M.S. Computer Science, Ph.D. coursework, 3 publications), plus 4 years of shipping production
-software. Runs self-hosted LLM and RAG systems (vLLM, FAISS) on AWS, built the LiveKit agent server that drives
-all real-time AI on live video calls, and ships on-device models in the Video Inspection Pro apps on Android and iOS. Works across the
-whole path from training a model to serving it to building the app that uses it.
+Machine learning engineer with 4 years shipping production software and graduate research in video action
+detection and robotic grasping (M.S. Computer Science, 3 publications). Builds real-time video AI, self-hosted
+LLM and RAG systems, and the apps that use them.
 
 \section{Skills}
-\skillrow{ML \& Vision}{PyTorch, TensorRT, DeepStream, Detectron2 (Mask R-CNN), YOLO, SlowFast, ML Kit (on-device), OpenCV, CUDA/Numba, TensorFlow, Real-ESRGAN}
-\skillrow{LLMs \& RAG}{vLLM, Qwen2.5, LangChain, FAISS, sentence-transformers, FastAPI, OpenAI-compatible APIs}
+\skillrow{ML \& Vision}{PyTorch, TensorRT, DeepStream, Detectron2 (Mask R-CNN), YOLO, SlowFast, OpenCV, CUDA, ML Kit}
+\skillrow{LLMs \& RAG}{vLLM, Qwen2.5, LangChain, FAISS, sentence-transformers, FastAPI}
 \skillrow{Languages}{Python, C++, Kotlin, Swift, C\#, TypeScript, SQL, Bash}
-\skillrow{Infrastructure}{LiveKit, WebRTC, AWS, Azure (Functions, Communication Services, DevOps), Docker, Linux, PostgreSQL, ROS, Git}
-\skillrow{Apps \& Automation}{Android (Jetpack Compose), iOS (Swift), GraphQL, Next.js, Playwright, Selenium}
+\skillrow{Platforms}{LiveKit, WebRTC, AWS, Azure, Docker, Linux, PostgreSQL, ROS, Android (Jetpack Compose), iOS, GraphQL}
 
 \section{Experience}
 
 \entry{Software Engineer \todo{exact title}}{Feb 2023 -- Present \todo{confirm start}}
       {Sjur Solutions \,/\, Video Inspection Pro (remote construction inspections)}{Tampa, FL}
 \begin{itemize}
-  \item Built the \textbf{LiveKit agent server} that triggers and orchestrates all real-time AI on live inspections. It joins each call
-        and runs live speech translation and detection on the inspection video, with vision models on \textbf{NVIDIA DeepStream} and \textbf{TensorRT}. Also moved live video from Azure
-        Communication Services to \textbf{self-hosted LiveKit} (WebRTC) to support it.
-  \item Built a self-hosted \textbf{LLM and RAG platform}: Qwen2.5-7B on \textbf{vLLM} (OpenAI-compatible API) in
-        \textbf{Docker on AWS}, plus a \textbf{RAG} service over the 8-volume 2023 Florida Building Code (PDF-to-Markdown
-        chapter parsing, \textbf{LangChain} chunking, sentence-transformer embeddings, \textbf{FAISS} retrieval, streaming
-        \textbf{FastAPI} answers with history-aware follow-ups), backing the internal SjurGPT assistant.
+  \item Built the \textbf{LiveKit agent server} that orchestrates all real-time AI on live inspections: live speech
+        translation and detection on the inspection video, with vision models on \textbf{NVIDIA DeepStream} and
+        \textbf{TensorRT}. Moved live video from Azure Communication Services to \textbf{self-hosted LiveKit} (WebRTC).
+  \item Built a self-hosted \textbf{LLM and RAG platform}: Qwen2.5-7B on \textbf{vLLM} in \textbf{Docker on AWS}, with
+        RAG over the 8-volume Florida Building Code (\textbf{LangChain} chunking, sentence-transformer embeddings,
+        \textbf{FAISS} retrieval, streaming \textbf{FastAPI} answers with history-aware follow-ups) behind the SjurGPT assistant.
         \todo{users, latency, GPU type}
-  \item Lead developer of the live-video inspection apps: built Android v2 from scratch in \textbf{Kotlin/Jetpack Compose}
-        ($\sim$970 commits), am rebuilding v3 on a new \textbf{GraphQL} backend, and am the main developer of the
-        \textbf{Swift} iOS v3 app; added drone support. The apps include \textbf{on-device ML} (live caption translation with ML Kit and
-        Apple Translation, edge detection) and a CameraX/libyuv video pipeline with low-light correction.
+  \item Lead developer of the live-video inspection apps: built Android v2 from scratch in \textbf{Kotlin/Jetpack Compose},
+        am rebuilding v3 on \textbf{GraphQL}, and am the main developer of the \textbf{Swift} iOS app. Shipped
+        \textbf{on-device ML} (live caption translation with ML Kit and Apple Translation) and a low-light video pipeline.
         \todo{users / inspections per month}
-  \item Built much of the frontend and backend of the \textbf{video and job-routing system}: \textbf{.NET} services on
-        Azure Communication Services (Job Router queues, distribution policies, worker skills) and an \textbf{Azure
-        Functions} service that scores and ranks inspectors to match them to calls.
-  \item Wrote Python bots (\textbf{Playwright, Selenium}, BeautifulSoup) that report inspection results to county permit
-        portals (Pasco County Accela) and fill county forms and PDFs automatically, replacing manual data entry.
-        \todo{hours saved per week}
-  \item Also built a C\#/.NET PDF digital-signing library (X.509), query tooling across six production PostgreSQL
-        databases, and the company's Next.js marketing sites on Azure Static Web Apps.
+  \item Built much of the \textbf{video and job-routing system} (\textbf{.NET} on Azure Communication Services Job Router,
+        \textbf{Azure Functions} that rank inspectors for calls), plus Python bots (\textbf{Playwright, Selenium}) that file
+        results with county permit portals.
 \end{itemize}
 
 \entry{Graduate Research \& Teaching Assistant}{Aug 2018 -- May 2022}
       {University of South Florida, Computer Science \& Engineering}{Tampa, FL}
 \begin{itemize}
-  \item \textbf{Robotic grasping (NSF M3X, CARRT lab):} built the vision system for a Franka Emika Panda arm with a
-        wrist-mounted Intel RealSense camera in \textbf{ROS}. Trained \textbf{Detectron2 Mask R-CNN} on COCO, used it to
-        segment objects in the Cornell grasp dataset, served it through an HTTP inference server, and ran GG-CNN multi-view grasp planning.
-  \item \textbf{Video action detection:} competed in \textbf{TRECVID ActEV} (fine-grained activity detection in untrimmed
-        surveillance video) and \textbf{EPIC-Kitchens-100} action recognition. Built dataset pipelines and SlowFast
-        baselines, ran object-recognition experiments, and wrote evaluation and confusion-matrix tooling. Co-authored
-        3 papers (WACV Workshops, TRECVID).
-  \item Helped teach Computer Vision (undergraduate and graduate), Automata, DevOps, and Python; presented a Detectron2
-        and Mask R-CNN tutorial at USF AI+X seminars.
+  \item \textbf{Robotic grasping (NSF M3X):} built the vision system for a Franka Emika Panda arm with a wrist-mounted
+        RealSense camera in \textbf{ROS}: \textbf{Detectron2 Mask R-CNN} segmentation served over HTTP, feeding GG-CNN grasp planning.
+  \item \textbf{Video action detection:} competed in \textbf{TRECVID ActEV} and \textbf{EPIC-Kitchens-100}; built dataset
+        pipelines, SlowFast baselines, and evaluation tooling. Co-authored 3 papers.
+  \item Helped teach Computer Vision, Automata, DevOps, and Python; presented a Detectron2 tutorial at USF AI+X seminars.
 \end{itemize}
-
-\entry{Undergraduate Researcher}{Jan 2016 -- May 2018}
-      {University of South Florida}{Tampa, FL}
-\begin{itemize}
-  \item Built a NAO robot that answers questions in the department office (Google Assistant SDK, Dialogflow), and
-        ported a gait recognition system from MATLAB to native C++ on Android.
-\end{itemize}
-
-\section{Selected Projects}
-\lineentry{\textbf{Real-time object-detection frame server} --- YOLOv10/YOLO11 inference server in PyTorch
-  \todo{TensorRT? FPS} with a browser webcam client.}{2025}
-\lineentry{\textbf{\href{https://github.com/sawyermade/detectron2_pkgs}{detectron2\_pkgs}} --- Mask R-CNN training on COCO 2017,
-  an HTTP inference server, and a ROS package.}{2020--2021}
-\lineentry{\textbf{\href{https://github.com/sawyermade/py-super-sample}{py-super-sample}} --- Real-ESRGAN image upscaler
-  running on the Apple Silicon GPU (PyTorch MPS).}{2026}
-\lineentry{\textbf{\href{https://github.com/sawyermade/mean_shift_cpu_cuda}{mean\_shift\_cpu\_cuda}} --- mean-shift image
-  segmentation on GPU with CUDA through Numba.}{2019}
 
 \section{Education}
 \lineentry{\textbf{M.S. Computer Science}, University of South Florida \;(GPA 3.8)}{Dec 2020}
 \lineentry{\textbf{B.S. Computer Science}, \textit{cum laude}, University of South Florida \;(GPA 3.82)}{May 2018}
-\lineentry{Ph.D. Computer Science coursework (computer vision), University of South Florida \todo{current status}}{2018 -- 2022}
+\lineentry{Ph.D. coursework in Computer Science (computer vision), University of South Florida}{2018 -- 2022}
 
 \section{Publications}
 \begin{itemize}
-  \item S.~N.~Aakur, \textbf{D.~Sawyer}, S.~Sarkar. \textit{Fine-grained Action Detection in Untrimmed Surveillance Videos.}
-        IEEE WACV Workshops, 2019.
-  \item S.~N.~Aakur, \textbf{D.~Sawyer}, M.~Balazia, S.~Sarkar. \textit{Fine-grained Action Detection in Long Surveillance Videos.}
-        TRECVID Workshop, 2018.
+  \item S.~N.~Aakur, \textbf{D.~Sawyer}, S.~Sarkar. \textit{Fine-grained Action Detection in Untrimmed Surveillance Videos.} WACV Workshops, 2019.
+  \item S.~N.~Aakur, \textbf{D.~Sawyer}, M.~Balazia, S.~Sarkar. \textit{Fine-grained Action Detection in Long Surveillance Videos.} TRECVID, 2018.
   \item S.~N.~Aakur, \textbf{D.~Sawyer}, M.~Balazia, S.~Sarkar. \textit{An Examination of Proposal-based Approaches to
         Fine-grained Activity Detection in Untrimmed Surveillance Videos.} 2018. \todo{venue}
 \end{itemize}
