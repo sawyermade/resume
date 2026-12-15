@@ -1,6 +1,6 @@
 ---
 title: Video Inspection Pro mobile apps
-summary: The Android and iOS apps for a remote construction-inspection platform that handles about 8,000 inspections a month, three generations of the Android app, and the video and job-routing system that connects inspectors to calls.
+summary: The Android and iOS apps for a remote construction-inspection platform (about 8,000 inspections a month, designed to scale to 10,000+ a week), three generations of the Android app, and the video and job-routing system that connects inspectors to calls.
 period: 2023–present
 role: Lead Android developer, main iOS v3 developer, and builder of much of the routing system
 stack: [Kotlin, Jetpack Compose, Java, Swift, GraphQL (Apollo), Firebase Cloud Messaging, Vonage/OpenTok, Azure Communication Services, .NET, Azure Functions]
