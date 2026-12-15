@@ -7,7 +7,7 @@ const inter = Inter({ subsets: ["latin"], variable: "--font-inter", display: "sw
 const mono = JetBrains_Mono({ subsets: ["latin"], variable: "--font-jb", display: "swap" });
 
 const profile = getProfile();
-const description = `${profile.headline}: ${profile.tagline.toLowerCase()}.`;
+const description = `${profile.headline}. ${profile.tagline}.`;
 
 export const metadata: Metadata = {
   metadataBase: new URL(profile.links.website),
