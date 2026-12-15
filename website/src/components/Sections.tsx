@@ -47,15 +47,19 @@ export function Work({ profile }: { profile: Profile }) {
     <Section id="work" title="Featured work">
       <div className="grid gap-5 md:grid-cols-2">
         {profile.featured.map((f, i) => (
-          <article
+          <a
             key={f.slug}
+            href={`/work/${f.slug}/`}
             className="group flex flex-col rounded-theme border border-border bg-surface p-6 transition-colors hover:border-accent"
           >
-            <span className="mb-3 font-mono text-xs text-muted">{String(i + 1).padStart(2, "0")}</span>
+            <span className="mb-3 flex justify-between font-mono text-xs text-muted">
+              {String(i + 1).padStart(2, "0")}
+              <span className="opacity-0 transition-opacity group-hover:opacity-100">Read more →</span>
+            </span>
             <h3 className="font-display text-lg font-semibold group-hover:text-accent">{f.title}</h3>
             <p className="mt-3 mb-5 flex-1 text-sm leading-relaxed text-muted">{f.blurb}</p>
             <Tags items={f.tags} />
-          </article>
+          </a>
         ))}
       </div>
     </Section>

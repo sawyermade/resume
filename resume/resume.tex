@@ -42,7 +42,7 @@ whole path from training a model to serving it to building the app that uses it.
   \item Built a self-hosted \textbf{LLM and RAG platform}: Qwen2.5-7B on \textbf{vLLM} (OpenAI-compatible API) in
         \textbf{Docker on AWS}, plus a \textbf{RAG} service over the 8-volume 2023 Florida Building Code (PDF-to-Markdown
         chapter parsing, \textbf{LangChain} chunking, sentence-transformer embeddings, \textbf{FAISS} retrieval, streaming
-        \textbf{FastAPI} answers with follow-up question rewriting), backing the internal SjurGPT assistant.
+        \textbf{FastAPI} answers with history-aware follow-ups), backing the internal SjurGPT assistant.
         \todo{users, latency, GPU type}
   \item Lead developer of the live-video inspection apps: built Android v2 from scratch in \textbf{Kotlin/Jetpack Compose}
         ($\sim$970 commits), am rebuilding v3 on a new \textbf{GraphQL} backend, and am the main developer of the

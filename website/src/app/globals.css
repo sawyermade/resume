@@ -67,6 +67,34 @@ body {
   color: var(--accent);
 }
 
+/* Write-up body text (Markdown rendered from data/work/*.md) */
+.prose { line-height: 1.75; }
+.prose > * + * { margin-top: 1.1em; }
+.prose h2 {
+  margin-top: 2.4em;
+  font-family: var(--display-font);
+  font-size: 1.35rem;
+  font-weight: 600;
+  letter-spacing: -0.01em;
+}
+.prose h2::before { content: var(--heading-prefix); color: var(--accent); }
+.prose h3 { margin-top: 1.8em; font-weight: 600; }
+.prose p, .prose li { color: var(--muted); }
+.prose strong { color: var(--text); font-weight: 600; }
+.prose ul { padding-left: 1.2em; list-style: square; }
+.prose ol { padding-left: 1.4em; list-style: decimal; }
+.prose li + li { margin-top: 0.4em; }
+.prose li::marker { color: var(--accent); }
+.prose a { color: var(--accent); text-decoration: underline; text-underline-offset: 3px; }
+.prose code {
+  font-family: var(--font-jb), monospace;
+  font-size: 0.85em;
+  padding: 0.1em 0.35em;
+  border: 1px solid var(--border);
+  border-radius: 4px;
+  color: var(--text);
+}
+
 /* Faint grid behind the hero in the terminal look only */
 :root[data-theme="terminal"] .hero-grid {
   background-image:
