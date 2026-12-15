@@ -32,20 +32,18 @@ LLM and RAG systems, and the apps that use them.
 
 \section{Experience}
 
-\entry{Software Engineer \todo{exact title}}{Feb 2023 -- Present \todo{confirm start}}
+\entry{Software Engineer}{Feb 2023 -- Present}
       {Sjur Solutions \,/\, Video Inspection Pro (remote construction inspections)}{Tampa, FL}
 \begin{itemize}
   \item Built the \textbf{LiveKit agent server} that orchestrates all real-time AI on live inspections: live speech
         translation and detection on the inspection video, with vision models on \textbf{NVIDIA DeepStream} and
         \textbf{TensorRT}. Moved live video from Azure Communication Services to \textbf{self-hosted LiveKit} (WebRTC).
-  \item Built a self-hosted \textbf{LLM and RAG platform}: Qwen2.5-7B on \textbf{vLLM} in \textbf{Docker on AWS}, with
+  \item Built a self-hosted \textbf{LLM and RAG platform}: Qwen2.5-7B on \textbf{vLLM} in \textbf{Docker} on \textbf{AWS EC2 NVIDIA GPU} instances, with
         RAG over the 8-volume Florida Building Code (\textbf{LangChain} chunking, sentence-transformer embeddings,
         \textbf{FAISS} retrieval, streaming \textbf{FastAPI} answers with history-aware follow-ups) behind the SjurGPT assistant.
-        \todo{users, latency, GPU type}
-  \item Lead developer of the live-video inspection apps: built Android v2 from scratch in \textbf{Kotlin/Jetpack Compose},
+  \item Lead developer of the live-video inspection apps ($\sim$8,000 inspections a month): built Android v2 from scratch in \textbf{Kotlin/Jetpack Compose},
         am rebuilding v3 on \textbf{GraphQL}, and am the main developer of the \textbf{Swift} iOS app. Shipped
         \textbf{on-device ML} (live caption translation with ML Kit and Apple Translation) and a low-light video pipeline.
-        \todo{users / inspections per month}
   \item Built much of the \textbf{video and job-routing system} (\textbf{.NET} on Azure Communication Services Job Router,
         \textbf{Azure Functions} that rank inspectors for calls), plus Python bots (\textbf{Playwright, Selenium}) that file
         results with county permit portals.
@@ -71,7 +69,7 @@ LLM and RAG systems, and the apps that use them.
   \item S.~N.~Aakur, \textbf{D.~Sawyer}, S.~Sarkar. \textit{Fine-grained Action Detection in Untrimmed Surveillance Videos.} WACV Workshops, 2019.
   \item S.~N.~Aakur, \textbf{D.~Sawyer}, M.~Balazia, S.~Sarkar. \textit{Fine-grained Action Detection in Long Surveillance Videos.} TRECVID, 2018.
   \item S.~N.~Aakur, \textbf{D.~Sawyer}, M.~Balazia, S.~Sarkar. \textit{An Examination of Proposal-based Approaches to
-        Fine-grained Activity Detection in Untrimmed Surveillance Videos.} 2018. \todo{venue}
+        Fine-grained Activity Detection in Untrimmed Surveillance Videos.} 2018.
 \end{itemize}
 
 \end{document}

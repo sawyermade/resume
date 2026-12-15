@@ -16,17 +16,19 @@
 - [ ] **Action detection** (`action-detection.md`): quick read.
 
 ### Resume, CV, and profile
-- [ ] Exact title at Sjur Solutions, and start date (says Feb 2023)
+- [x] Title at Sjur Solutions and start date: Software Engineer, Feb 2023
 - [x] Ph.D. status: coursework, stopped May 2022, not completed
 - [x] Ph.D. dates: Aug 2018 to May 2022 everywhere
-- [ ] Venue for "An Examination of Proposal-based Approaches…" (2018), and whether the Scholar list is complete
+- [x] Venue for "An Examination of Proposal-based Approaches…": no published venue found (Crossref has none), listed as 2018
+- [ ] Whether the Scholar list is complete
 - [ ] iOS stack details: SwiftUI or UIKit
 - [x] Resume trimmed to one page (the CV keeps the full detail)
 
 ## Numbers to add (these make every bullet stronger)
-- [ ] Users, inspections, or calls per month on Video Inspection Pro
+- [x] Inspections per month on Video Inspection Pro: about 8,000
 - [ ] Agent server: calls handled, latency
-- [ ] LLM/RAG: users, query volume, latency, GPU
+- [x] LLM/RAG GPU: AWS EC2 NVIDIA GPU instances
+- [ ] LLM/RAG: users, query volume, latency (optional)
 - [ ] Bots: hours or records saved per week
 - [ ] Frame server: TensorRT or not, frames per second (dropped from the resume for now)
 
@@ -43,6 +45,7 @@
 ## Done
 - **Resume:** trimmed to one page: shorter summary and bullets; Undergraduate Researcher and Selected Projects removed (still in the CV) (`478922b`). Public PDF on the site and the `make send` copy with phone both checked at one page; CV stays at 3.
 - **Site:** link-preview description keeps the tagline's capitals (`896bf65`).
+- **Resume and CV:** all TODO markers cleared; added about 8,000 inspections a month and AWS EC2 NVIDIA GPU instances (also on the site and write-ups); CV Ph.D. entry now matches the resume.
 - **Deploy:** GitHub Actions bumped to Node 24 versions (checkout v7, setup-tectonic v4, cache v6, setup-node v7, upload-pages-artifact v5, deploy-pages v5); deploy runs with no deprecation warnings (`40b34c4`).
 - **Site:** favicon replaced with a terminal-style green-on-dark "DS" icon: `favicon.ico`, 32 px PNG, SVG, and Apple touch icon; checked in Safari (`f5e9513`). The Solaire avatar stays as the link-preview image.
 - **Resume, CV, site:** DeepStream and TensorRT for detection on inspection video, in the LiveKit bullet, skills, and write-up (`c31fa7b`).

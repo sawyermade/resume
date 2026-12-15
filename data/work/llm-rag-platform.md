@@ -28,7 +28,7 @@ was an assistant that answers from the code itself, running on our own infrastru
 ## Serving the model
 
 I run **Qwen2.5-7B-Instruct** on **vLLM**, using its OpenAI-compatible API, behind a small **FastAPI**
-proxy, in **Docker on AWS**. Because the API is OpenAI-compatible, the rest of the stack talks to it with
+proxy, in **Docker on AWS EC2 NVIDIA GPU instances**. Because the API is OpenAI-compatible, the rest of the stack talks to it with
 standard client libraries, and the model can be swapped without touching the callers.
 
 ## The document pipeline
