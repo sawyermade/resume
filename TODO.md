@@ -52,7 +52,7 @@
 - **LinkedIn (December 2026):**
   - Headline: Machine Learning Engineer, open to remote or Tampa.
   - About rewritten.
-  - New role: Software Engineer at Sjur Solutions, Feb 2023 to present, with full description (includes DeepStream and TensorRT).
+  - New role: Software Engineer at Sjur Solutions, Feb 2023 to present, with full description (includes DeepStream and TensorRT, and about 8,000 inspections a month).
   - USF roles: Graduate Research Assistant and Graduate Teaching Assistant, ending May 2022.
   - Education: Ph.D. changed to "Ph.D. coursework (not completed)", Aug 2018 to May 2022.
   - Contact info: GitHub added.
