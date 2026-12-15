@@ -13,7 +13,14 @@ export const metadata: Metadata = {
   metadataBase: new URL(profile.links.website),
   title: `${profile.name} | ${profile.headline}`,
   description,
-  icons: { icon: "/avatar.jpg", apple: "/avatar.jpg" },
+  icons: {
+    icon: [
+      { url: "/favicon.ico", sizes: "any" },
+      { url: "/icon-32.png", sizes: "32x32", type: "image/png" },
+      { url: "/icon.svg", type: "image/svg+xml" },
+    ],
+    apple: { url: "/apple-touch-icon.png", sizes: "180x180" },
+  },
   openGraph: {
     type: "website",
     url: profile.links.website,
