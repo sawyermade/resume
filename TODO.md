@@ -60,7 +60,8 @@
   - USF roles: Graduate Research Assistant and Graduate Teaching Assistant, ending May 2022.
   - Education: Ph.D. changed to "Ph.D. coursework (not completed)", Aug 2018 to May 2022. Grades fixed to match the resume: M.S. 3.8 (was 3.9), B.S. "3.82, cum laude" (was 3.8).
   - Contact info: GitHub added.
-  - Featured: danielsawyer.com, then the RAG and LiveKit write-ups; old resume and CV PDFs removed.
+  - Featured: the current one-page resume PDF (public copy, no phone; re-upload after resume changes), then danielsawyer.com, then the RAG and LiveKit write-ups; old resume and CV PDFs removed.
+  - Cover photo: banner in the site's terminal style (detection boxes, "Computer vision, real-time video AI, and self-hosted LLM systems.", tech list, danielsawyer.com), 3168x792.
   - Open to Work: ML Engineer, Computer Vision Engineer, AI Engineer, Software Engineer (ML); Tampa on-site, hybrid, or remote; recruiters only.
   - Publications: the 3 papers.
   - Skills: 17 added and linked to Sjur (LLM, RAG, LiveKit, WebRTC, Kotlin, Swift, Android, iOS, FastAPI, Docker, AWS, Azure, LangChain, DeepStream, NVIDIA TensorRT, Jetpack Compose, GraphQL). Machine Learning, Computer Vision, PyTorch, and Python also linked to Sjur.
