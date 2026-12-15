@@ -1,0 +1,178 @@
+# Master record for the resume, CV, and website (danielsawyer.com).
+# The website reads this file at build time. The .tex files are kept in step by hand.
+# Private notes, sources, and open questions live in data/private/ (not committed).
+
+name: Daniel Sawyer
+headline: Machine Learning Engineer
+tagline: Computer vision, real-time video AI, and LLM systems
+location: Tampa, FL
+email: daniel@danielsawyer.com
+links:
+  website: https://danielsawyer.com
+  github: https://github.com/sawyermade
+  linkedin: https://www.linkedin.com/in/sawyermade0/
+  scholar: https://scholar.google.com/citations?user=4F2r-oYAAAAJ
+
+summary: >
+  Machine learning engineer with graduate research in video action detection and
+  vision for robotic grasping (M.S. Computer Science, Ph.D. coursework, 3 publications),
+  plus 4 years of shipping production software. I run self-hosted LLM and RAG systems
+  (vLLM, FAISS) on AWS, built the LiveKit agent server that drives all real-time AI on
+  live video calls, and ship on-device models in the Video Inspection Pro apps on
+  Android and iOS. I work across the whole path from training a model to serving it
+  to building the app that uses it.
+
+# Cards in the website's "Featured work" section, in display order.
+featured:
+  - slug: livekit-agent-server
+    title: LiveKit agent server for live inspections
+    blurb: >
+      The server that triggers and orchestrates all real-time AI on live video
+      inspections: live speech translation and detection on the inspection video.
+      Moved live video from Azure Communication Services to self-hosted LiveKit to support it.
+    tags: [LiveKit, WebRTC, Real-time ML, Translation, Detection]
+  - slug: llm-rag-platform
+    title: Self-hosted LLM and RAG platform
+    blurb: >
+      Qwen2.5-7B on vLLM in Docker on AWS, with a RAG service over the 8-volume 2023
+      Florida Building Code: PDF parsing, chunking, sentence-transformer embeddings,
+      FAISS retrieval, and streaming answers that handle follow-up questions.
+    tags: [vLLM, RAG, LangChain, FAISS, FastAPI, AWS]
+  - slug: on-device-ml
+    title: On-device ML in the Video Inspection Pro apps
+    blurb: >
+      Live caption translation that runs entirely on the phone (ML Kit, Apple
+      Translation), plus a CameraX and libyuv video pipeline with automatic
+      low-light correction for outgoing inspection video.
+    tags: [ML Kit, Apple Translation, Android, iOS, Edge ML]
+  - slug: inspection-apps
+    title: Video Inspection Pro mobile apps
+    blurb: >
+      Lead developer of the Android app across three generations (Java, Kotlin and
+      Jetpack Compose, GraphQL) and main developer of the Swift iOS app, plus the video
+      and job-routing system that matches inspectors to calls.
+    tags: [Kotlin, Swift, GraphQL, Azure, .NET]
+  - slug: robot-grasping
+    title: Vision for robotic grasping (NSF M3X)
+    blurb: >
+      Vision system for a Franka Emika Panda arm with a wrist-mounted RealSense camera
+      in ROS: Detectron2 Mask R-CNN segmentation served over HTTP, feeding GG-CNN
+      multi-view grasp planning.
+    tags: [Detectron2, Mask R-CNN, ROS, RealSense, PyTorch]
+  - slug: action-detection
+    title: Fine-grained action detection in video
+    blurb: >
+      Research on activity detection in long, untrimmed surveillance video for TRECVID
+      ActEV and action recognition on EPIC-Kitchens-100. Three co-authored papers.
+    tags: [Video Understanding, SlowFast, PyTorch, Research]
+
+experience:
+  - company: Sjur Solutions (Video Inspection Pro)
+    url: https://videoinspectionpro.com
+    location: Tampa, FL
+    title: Software Engineer
+    start: 2023-02
+    end: present
+    highlights:
+      - Built the LiveKit agent server that triggers and orchestrates all real-time AI on live inspections, running live speech translation and detection on inspection video. Moved live video from Azure Communication Services to self-hosted LiveKit (WebRTC) to support it.
+      - Built a self-hosted LLM and RAG platform. Qwen2.5-7B served through vLLM (OpenAI-compatible API) behind a FastAPI proxy in Docker on AWS, with a RAG service over the 8-volume 2023 Florida Building Code (pdfplumber parsing, LangChain chunking, sentence-transformer embeddings, FAISS retrieval, streaming answers with follow-up question rewriting). It backs the internal SjurGPT assistant.
+      - Lead developer of the live-video inspection apps. Built Android v2 from scratch in Kotlin and Jetpack Compose, am rebuilding v3 on a new GraphQL backend, and am the main developer of the Swift iOS v3 app; added drone support.
+      - Shipped on-device ML and video processing in the apps. Live caption translation runs on the phone (Google ML Kit translation models downloaded on demand, Apple Translation on iOS), and a CameraX and libyuv pipeline feeds raw frames into calls with automatic low-light detection and contrast-limited histogram equalization.
+      - Built much of the frontend and backend of the video and job-routing system. .NET services on Azure Communication Services (Job Router queues, distribution policies, worker skills) and an Azure Functions service that scores and ranks inspectors to match them to calls.
+      - Wrote Python bots (Playwright, Selenium, BeautifulSoup) that report inspection results to county permit portals and fill county forms and PDFs automatically.
+      - Also built a C#/.NET PDF digital-signing library (X.509), database query tooling, and the company's Next.js marketing sites on Azure Static Web Apps.
+
+  - company: University of South Florida
+    url: https://www.usf.edu
+    location: Tampa, FL
+    title: Graduate Research & Teaching Assistant
+    start: 2018-08
+    end: 2022-05
+    highlights:
+      - Robotic grasping (NSF M3X, CARRT lab). Built the vision system for a Franka Emika Panda arm with a wrist-mounted Intel RealSense camera in ROS. Trained Detectron2 Mask R-CNN on COCO, used it to segment the Cornell grasp dataset, served it over HTTP, and ran GG-CNN multi-view grasp planning.
+      - Video action detection. Competed in TRECVID ActEV and EPIC-Kitchens-100. Built dataset pipelines and SlowFast baselines, ran object-recognition experiments, and wrote evaluation tooling. Co-authored 3 papers.
+      - Helped teach Computer Vision (undergraduate and graduate), Automata, DevOps, and Python; presented a Detectron2 and Mask R-CNN tutorial at USF AI+X seminars.
+
+  - company: University of South Florida
+    url: https://www.usf.edu
+    location: Tampa, FL
+    title: Undergraduate Researcher
+    start: 2016-01
+    end: 2018-05
+    highlights:
+      - Built a NAO robot that answers questions in the CSE department office (Google Assistant SDK, Dialogflow).
+      - Ported a gait recognition system from MATLAB to native C++ on Android.
+      - Built an Android app for autobiographical-memory research that logs user data to InfluxDB.
+
+education:
+  - school: University of South Florida
+    degree: Ph.D. Computer Science (coursework)
+    start: 2018-08
+    end: 2022-05
+  - school: University of South Florida
+    degree: M.S. Computer Science
+    start: 2018-08
+    end: 2020-12
+    gpa: "3.8"
+  - school: University of South Florida
+    degree: B.S. Computer Science, cum laude
+    start: 2015-05
+    end: 2018-05
+    gpa: "3.82"
+
+publications:
+  - authors: S. N. Aakur, D. Sawyer, S. Sarkar
+    title: Fine-grained Action Detection in Untrimmed Surveillance Videos
+    venue: IEEE Winter Applications of Computer Vision Workshops (WACVW)
+    year: 2019
+  - authors: S. N. Aakur, D. Sawyer, M. Balazia, S. Sarkar
+    title: Fine-grained Action Detection in Long Surveillance Videos
+    venue: TRECVID Workshop (ActEV)
+    year: 2018
+  - authors: S. N. Aakur, D. Sawyer, M. Balazia, S. Sarkar
+    title: An Examination of Proposal-based Approaches to Fine-grained Activity Detection in Untrimmed Surveillance Videos
+    year: 2018
+
+skills:
+  - group: ML & Vision
+    items: [PyTorch, TensorRT, Detectron2, YOLO, SlowFast, OpenCV, CUDA, TensorFlow, ML Kit]
+  - group: LLMs & RAG
+    items: [vLLM, Qwen2.5, LangChain, FAISS, sentence-transformers, FastAPI]
+  - group: Real-time video
+    items: [LiveKit, WebRTC, Azure Communication Services, CameraX, libyuv]
+  - group: Languages
+    items: [Python, C++, Kotlin, Swift, C#, TypeScript, SQL, Bash]
+  - group: Infrastructure
+    items: [AWS, Azure, Docker, Linux, PostgreSQL, ROS, GitHub Actions]
+  - group: Apps
+    items: [Android (Jetpack Compose), iOS (Swift), GraphQL, Next.js, Playwright]
+
+projects:
+  - name: detectron2_pkgs
+    url: https://github.com/sawyermade/detectron2_pkgs
+    year: 2020–2021
+    description: Mask R-CNN training on COCO 2017, an HTTP inference server, and a ROS package.
+  - name: py-super-sample
+    url: https://github.com/sawyermade/py-super-sample
+    year: "2026"
+    description: Real-ESRGAN image upscaler running on the Apple Silicon GPU (PyTorch MPS).
+  - name: mean_shift_cpu_cuda
+    url: https://github.com/sawyermade/mean_shift_cpu_cuda
+    year: "2019"
+    description: Mean-shift image segmentation on GPU with CUDA through Numba.
+  - name: epic_tools
+    url: https://github.com/sawyermade/epic_tools
+    year: "2021"
+    description: Dataset, object-recognition, and evaluation tooling for EPIC-Kitchens-100.
+  - name: macos_win10_usb
+    url: https://github.com/sawyermade/macos_win10_usb
+    year: "2022"
+    description: Scripts to build a bootable Windows 10 USB drive on Apple Silicon Macs.
+
+teaching:
+  - Computer Vision (undergraduate and graduate), Automata, DevOps, and Python at USF CSE, 2018–2022
+
+references:
+  - Dr. Sudeep Sarkar, University of South Florida
+  - Dr. Dmitry Goldgof, University of South Florida
+  - Dr. Lawrence Hall, University of South Florida

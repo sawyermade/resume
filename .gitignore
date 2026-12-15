@@ -1,0 +1,14 @@
+build/
+*.aux
+*.log
+*.out
+.DS_Store
+
+# Private notes and contact details
+data/private/
+# Site build output
+website/node_modules/
+website/.next/
+website/out/
+website/public/pdf/
+website/tsconfig.tsbuildinfo

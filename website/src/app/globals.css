@@ -1,0 +1,109 @@
+@import "tailwindcss";
+
+/* Two looks, picked with the switcher in the header and stored in localStorage.
+   Each sets the same variables; components only use the Tailwind names below. */
+
+:root,
+:root[data-theme="terminal"] {
+  --bg: #0a0e13;
+  --surface: #10161e;
+  --border: #1e2935;
+  --text: #d5dde7;
+  --muted: #8494a7;
+  --accent: #3ddc84;
+  --accent-2: #f2c14e;
+  --on-accent: #06140c;
+  --display-font: var(--font-jb);
+  --heading-prefix: "// ";
+  --radius: 4px;
+  color-scheme: dark;
+}
+
+:root[data-theme="clean"] {
+  --bg: #fafaf9;
+  --surface: #ffffff;
+  --border: #e4e2df;
+  --text: #1c1a17;
+  --muted: #5f5a54;
+  --accent: #1f4fd1;
+  --accent-2: #0e7a6d;
+  --on-accent: #ffffff;
+  --display-font: var(--font-inter);
+  --heading-prefix: "";
+  --radius: 12px;
+  color-scheme: light;
+}
+
+@theme inline {
+  --color-bg: var(--bg);
+  --color-surface: var(--surface);
+  --color-border: var(--border);
+  --color-text: var(--text);
+  --color-muted: var(--muted);
+  --color-accent: var(--accent);
+  --color-accent-2: var(--accent-2);
+  --color-on-accent: var(--on-accent);
+  --font-sans: var(--font-inter);
+  --font-mono: var(--font-jb);
+  --font-display: var(--display-font);
+  --radius-theme: var(--radius);
+}
+
+html {
+  scroll-behavior: smooth;
+  scroll-padding-top: 5rem;
+}
+
+body {
+  background: var(--bg);
+  color: var(--text);
+  font-family: var(--font-inter), system-ui, sans-serif;
+  -webkit-font-smoothing: antialiased;
+  transition: background-color 0.2s, color 0.2s;
+}
+
+.section-title::before {
+  content: var(--heading-prefix);
+  color: var(--accent);
+}
+
+/* Faint grid behind the hero in the terminal look only */
+:root[data-theme="terminal"] .hero-grid {
+  background-image:
+    linear-gradient(var(--border) 1px, transparent 1px),
+    linear-gradient(90deg, var(--border) 1px, transparent 1px);
+  background-size: 40px 40px;
+  mask-image: radial-gradient(ellipse at 30% 40%, black 20%, transparent 75%);
+}
+
+/* Detection box drawn around the name in the hero */
+.detect-box {
+  animation: detect-in 0.9s cubic-bezier(0.2, 0.8, 0.2, 1) 0.3s both;
+}
+.detect-label {
+  animation: detect-label 0.4s ease-out 1.1s both;
+}
+.detect-scan {
+  animation: detect-scan 2.4s ease-in-out 0.2s 1 both;
+}
+
+@keyframes detect-in {
+  from { opacity: 0; transform: scale(1.12); }
+  to { opacity: 1; transform: scale(1); }
+}
+@keyframes detect-label {
+  from { opacity: 0; transform: translateY(4px); }
+  to { opacity: 1; transform: translateY(0); }
+}
+@keyframes detect-scan {
+  0% { top: 0; opacity: 0; }
+  15% { opacity: 0.9; }
+  85% { opacity: 0.9; }
+  100% { top: 100%; opacity: 0; }
+}
+
+@media (prefers-reduced-motion: reduce) {
+  html { scroll-behavior: auto; }
+  .detect-box, .detect-label, .detect-scan { animation: none; }
+  .detect-scan { display: none; }
+}
