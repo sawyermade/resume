@@ -3,7 +3,7 @@ title: Video Inspection Pro mobile apps
 summary: The Android and iOS apps for a remote construction-inspection platform (about 8,000 inspections a month, designed to scale to 10,000+ a week), three generations of the Android app, and the video and job-routing system that connects inspectors to calls.
 period: 2023–present
 role: Lead Android developer, main iOS v3 developer, and builder of much of the routing system
-stack: [Kotlin, Jetpack Compose, Java, Swift, GraphQL (Apollo), Firebase Cloud Messaging, Vonage/OpenTok, Azure Communication Services, .NET, Azure Functions]
+stack: [Kotlin, Jetpack Compose, Java, Swift, SwiftUI, GraphQL (Apollo), Firebase Cloud Messaging, Vonage/OpenTok, Azure Communication Services, .NET, Azure Functions]
 flowTitle: Getting an inspector onto a call
 flow:
   - label: Inspection request
@@ -39,7 +39,7 @@ schedule, join, and run an inspection.
 
 ## The iOS app
 
-I'm the main developer of the **Swift** iOS v3 app (about 125 of its 160 commits), built on the same
+I'm the main developer of the **Swift** and **SwiftUI** iOS v3 app (about 125 of its 160 commits), built on the same
 GraphQL backend with Apollo and kept feature-matched with Android, including live captions with Apple's
 on-device Translation framework.
 

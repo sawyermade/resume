@@ -20,8 +20,8 @@
 - [x] Ph.D. status: coursework, stopped May 2022, not completed
 - [x] Ph.D. dates: Aug 2018 to May 2022 everywhere
 - [x] Venue for "An Examination of Proposal-based Approaches…": no published venue found (Crossref has none), listed as 2018
-- [ ] Whether the Scholar list is complete
-- [ ] iOS stack details: SwiftUI or UIKit
+- [x] Scholar list: complete as listed
+- [x] iOS stack: SwiftUI (on the site, resume, and CV)
 - [x] Resume trimmed to one page (the CV keeps the full detail)
 
 ## Numbers to add (these make every bullet stronger)
